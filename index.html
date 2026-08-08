@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GOSWAMI MOBILE | Barwani</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">GOSWAMI <span>MOBILE</span></div>
+  <nav><a href="#home">होम</a><a href="#products">मोबाइल्स</a><a href="#offers">ऑफर्स</a><a href="#contact">संपर्क</a></nav>
+  <button class="cart" onclick="openCart()">🛒 कार्ट <b id="count">0</b></button>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div><p class="eyebrow">PREMIUM MOBILE STORE • BARWANI</p>
+  <h1>आपका भरोसेमंद<br><span>मोबाइल स्टोर</span></h1>
+  <p>नए स्मार्टफोन, एक्सेसरीज़ और शानदार ऑफर्स — Moti Mata Mandir, Barwani.</p>
+  <a class="btn" href="#products">मोबाइल देखें →</a>
+  <a class="btn ghost" href="tel:9329173559">📞 कॉल करें</a></div>
+  <div class="hero-card">📱<strong>GOSWAMI</strong><small>Premium Phones & Accessories</small></div>
+</section>
+
+<section id="offers" class="strip"><b>🔥 आज के ऑफर्स</b><span>चुनिंदा मोबाइल्स पर शानदार कीमतें • Stock सीमित</span></section>
+
+<section id="products" class="section">
+<h2>लोकप्रिय मोबाइल्स</h2><p class="muted">अपना मोबाइल चुनें और कार्ट में जोड़ें।</p>
+<div id="grid" class="grid"></div>
+</section>
+
+<section id="contact" class="contact">
+<h2>GOSWAMI MOBILE</h2><p>📍 Moti Mata Mandir, Barwani</p><p>📞 <a href="tel:9329173559">9329173559</a></p>
+<a class="btn" href="https://wa.me/919329173559?text=Namaste%20Goswami%20Mobile%2C%20mujhe%20mobile%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank">WhatsApp पर पूछें</a>
+</section>
+</main>
+
+<div id="cartModal" class="modal"><div class="modal-box"><button class="close" onclick="closeCart()">×</button><h2>आपका कार्ट</h2><div id="cartItems"></div><div class="total">कुल: ₹<span id="total">0</span></div><button class="btn full" onclick="checkout()">Checkout</button></div></div>
+
+<footer>© 2026 GOSWAMI MOBILE • Barwani</footer>
+<script src="app.js"></script>
+</body></html>
